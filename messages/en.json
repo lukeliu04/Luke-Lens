@@ -1,0 +1,86 @@
+{
+  "common": {
+    "home": "Home",
+    "aiDaily": "AI Daily",
+    "developmentalScience": "Developmental Science Daily",
+    "favorites": "Favorites",
+    "language": "Language",
+    "search": "Search",
+    "sortBy": "Sort by",
+    "newest": "Newest",
+    "highestQuality": "Highest quality",
+    "highestImpact": "Highest impact",
+    "all": "All",
+    "news": "News",
+    "research": "Research",
+    "readMore": "Read more",
+    "source": "Source",
+    "date": "Date",
+    "category": "Category",
+    "qualityScore": "Quality score",
+    "remove": "Remove",
+    "save": "Save"
+  },
+  "home": {
+    "title": "Luke's Lens",
+    "subtitle": "",
+    "intro": "Your daily briefing for the most important updates in AI and developmental science. Curated for authority, clarity, and impact.",
+    "aiDailyCardTitle": "AI Daily",
+    "aiDailyCardDesc": "Major AI news and research papers.",
+    "devScienceCardTitle": "Developmental Science Daily",
+    "devScienceCardDesc": "Autism, neuroscience, child development, and child psychology.",
+    "todaysHighlights": "Today's highlights",
+    "viewAll": "View all",
+    "quickFavorites": "Your saved items",
+    "viewDailyBriefing": "View daily briefing →"
+  },
+  "aiDaily": {
+    "title": "AI Daily",
+    "description": "Major AI news and research, curated for quality and impact.",
+    "majorNews": "Major News",
+    "majorResearch": "Major Research"
+  },
+  "devScience": {
+    "title": "Developmental Science Daily",
+    "description": "News and research in autism, neuroscience, child development, and child psychology.",
+    "majorNews": "Major News",
+    "majorResearch": "Major Research",
+    "autism": "Autism",
+    "neuroscience": "Neuroscience",
+    "childDevelopment": "Child Development",
+    "childPsychology": "Child Psychology"
+  },
+  "favorites": {
+    "title": "Favorites",
+    "emptyTitle": "No saved items yet",
+    "emptyDesc": "Bookmark articles and papers from AI Daily or Developmental Science to see them here.",
+    "filterBySection": "Section",
+    "filterByType": "Type",
+    "filterByDate": "Date"
+  },
+  "item": {
+    "whyItMatters": "Why it matters",
+    "whySelected": "Why it was selected",
+    "originalLink": "Original link",
+    "tags": "Tags",
+    "type": "Type",
+    "backToList": "Back to list"
+  },
+  "badges": {
+    "must_read": "Must Read",
+    "high_signal": "High Signal",
+    "research_breakthrough": "Research Breakthrough",
+    "policy_relevant": "Policy Relevant",
+    "clinical_family_relevance": "Clinical / Family Relevance",
+    "industry_defining": "Industry Defining"
+  },
+  "filters": {
+    "all": "All",
+    "news": "News",
+    "research": "Research"
+  },
+  "empty": {
+    "noResults": "No items match your filters.",
+    "tryAdjusting": "Try adjusting filters or search."
+  }
+}

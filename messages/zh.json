@@ -1,0 +1,86 @@
+{
+  "common": {
+    "home": "首页",
+    "aiDaily": "AI 日报",
+    "developmentalScience": "发展科学日报",
+    "favorites": "收藏",
+    "language": "语言",
+    "search": "搜索",
+    "sortBy": "排序",
+    "newest": "最新",
+    "highestQuality": "质量最高",
+    "highestImpact": "影响最大",
+    "all": "全部",
+    "news": "新闻",
+    "research": "研究",
+    "readMore": "阅读全文",
+    "source": "来源",
+    "date": "日期",
+    "category": "分类",
+    "qualityScore": "质量分",
+    "remove": "移除",
+    "save": "保存"
+  },
+  "home": {
+    "title": "Luke's Lens",
+    "subtitle": "",
+    "intro": "每日精选 AI 与发展科学领域最重要动态。注重权威性、清晰度与影响力。",
+    "aiDailyCardTitle": "AI 日报",
+    "aiDailyCardDesc": "重要 AI 新闻与研究论文。",
+    "devScienceCardTitle": "发展科学日报",
+    "devScienceCardDesc": "自闭症、神经科学、儿童发展与儿童心理学。",
+    "todaysHighlights": "今日精选",
+    "viewAll": "查看全部",
+    "quickFavorites": "已保存",
+    "viewDailyBriefing": "查看每日简报 →"
+  },
+  "aiDaily": {
+    "title": "AI 日报",
+    "description": "重要 AI 新闻与研究，按质量与影响力精选。",
+    "majorNews": "重要新闻",
+    "majorResearch": "重要研究"
+  },
+  "devScience": {
+    "title": "发展科学日报",
+    "description": "自闭症、神经科学、儿童发展与儿童心理学领域的新闻与研究。",
+    "majorNews": "重要新闻",
+    "majorResearch": "重要研究",
+    "autism": "自闭症",
+    "neuroscience": "神经科学",
+    "childDevelopment": "儿童发展",
+    "childPsychology": "儿童心理学"
+  },
+  "favorites": {
+    "title": "收藏",
+    "emptyTitle": "暂无收藏",
+    "emptyDesc": "在 AI 日报或发展科学日报中收藏文章与论文后，将显示在此。",
+    "filterBySection": "版块",
+    "filterByType": "类型",
+    "filterByDate": "日期"
+  },
+  "item": {
+    "whyItMatters": "为何重要",
+    "whySelected": "入选理由",
+    "originalLink": "原文链接",
+    "tags": "标签",
+    "type": "类型",
+    "backToList": "返回列表"
+  },
+  "badges": {
+    "must_read": "必读",
+    "high_signal": "高价值",
+    "research_breakthrough": "研究突破",
+    "policy_relevant": "政策相关",
+    "clinical_family_relevance": "临床/家庭相关",
+    "industry_defining": "行业定义"
+  },
+  "filters": {
+    "all": "全部",
+    "news": "新闻",
+    "research": "研究"
+  },
+  "empty": {
+    "noResults": "没有匹配的条目。",
+    "tryAdjusting": "请尝试调整筛选或搜索。"
+  }
+}
