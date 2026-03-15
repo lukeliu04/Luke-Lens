@@ -1,7 +1,7 @@
-import { getDevScienceItems } from "@/lib/data/mock-items";
+import { getDevScienceItems } from "@/lib/data/items";
 import { DevScienceDailyClient } from "./DevScienceDailyClient";
 
-export default function DevelopmentalSciencePage() {
-  const items = getDevScienceItems();
+export default async function DevelopmentalSciencePage() {
+  const items = await getDevScienceItems();
   return <DevScienceDailyClient initialItems={items} />;
 }

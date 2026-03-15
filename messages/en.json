@@ -82,5 +82,12 @@
   "empty": {
     "noResults": "No items match your filters.",
     "tryAdjusting": "Try adjusting filters or search."
+  },
+  "pagination": {
+    "next20": "Next 20",
+    "previous": "Previous",
+    "first": "First 20",
+    "goToPage": "Go to page",
+    "showing": "Showing {from}–{to} of {total}"
   }
 }

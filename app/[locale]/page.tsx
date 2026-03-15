@@ -1,14 +1,14 @@
 import { Link } from "@/lib/navigation";
-import { useTranslations } from "next-intl";
+import { getTranslations } from "next-intl/server";
 import { SectionCard } from "@/components/layout/SectionCard";
 import { ItemCard } from "@/components/content/ItemCard";
 import { Button } from "@/components/ui/button";
-import { getTopHighlights } from "@/lib/data/mock-items";
+import { getTopHighlights } from "@/lib/data/items";
 import { Heart } from "lucide-react";
 
-export default function HomePage() {
-  const t = useTranslations("home");
-  const { ai, dev } = getTopHighlights(3, 3);
+export default async function HomePage() {
+  const t = await getTranslations("home");
+  const { ai, dev } = await getTopHighlights(3, 3);
 
   return (
     <div className="space-y-12">

@@ -31,9 +31,9 @@ export function ItemDetail({ item }: ItemDetailProps) {
   const tCommon = useTranslations("common");
   const tBadges = useTranslations("badges");
   const isZh = locale === "zh";
-  const title = isZh ? item.title_zh : item.title_en;
-  const summary = isZh ? item.summary_zh : item.summary_en;
-  const whyMatters = isZh ? item.why_it_matters_zh : item.why_it_matters_en;
+  const title = isZh && item.title_zh?.trim() ? item.title_zh : item.title_en;
+  const summary = isZh && item.summary_zh?.trim() ? item.summary_zh : item.summary_en;
+  const whyMatters = isZh && item.why_it_matters_zh?.trim() ? item.why_it_matters_zh : item.why_it_matters_en;
   const dateLocale = isZh ? zhCN : enUS;
   const dateStr = format(new Date(item.publish_date), "PPP", { locale: dateLocale });
 

@@ -81,7 +81,16 @@ The app is built so real ingestion can plug in later:
 8. (Future) Summarization / translation for bilingual fields.
 9. Render in UI; allow favorite/save.
 
-MVP uses **mock data** in `lib/data/mock-items.ts` and the pipeline helpers in `lib/data/pipeline.ts` and `lib/utils/scoring.ts`.
+## Real-time data
+
+The app **ingests live content** from the suggested sources and updates daily:
+
+- **RSS feeds**: Configured in `lib/data/feeds.ts` (OpenAI, Google DeepMind, Anthropic, Meta AI, Google Research, MIT Technology Review). Add or change `feed_url` there.
+- **arXiv API**: AI research papers from `cs.AI` (handled in `lib/data/ingest.ts`).
+- **Caching**: Content is cached for **24 hours** (`lib/data/items.ts`). After that, the next request runs the pipeline again.
+- **Fallback**: If ingestion fails (e.g. feed down), the app falls back to mock data in `lib/data/mock-items.ts`.
+
+To add more sources, add entries to `FEED_SOURCES` in `lib/data/feeds.ts` with a valid `feed_url`, or extend the arXiv/API logic in `ingest.ts`.
 
 ## Next Steps for Real Data
 

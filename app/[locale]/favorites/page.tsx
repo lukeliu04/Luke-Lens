@@ -1,6 +1,7 @@
-import { mockItems } from "@/lib/data/mock-items";
+import { getAllItems } from "@/lib/data/items";
 import { FavoritesClient } from "./FavoritesClient";
 
-export default function FavoritesPage() {
-  return <FavoritesClient allItems={mockItems} />;
+export default async function FavoritesPage() {
+  const allItems = await getAllItems();
+  return <FavoritesClient allItems={allItems} />;
 }

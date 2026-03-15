@@ -1,5 +1,5 @@
 import { notFound } from "next/navigation";
-import { getItemById } from "@/lib/data/mock-items";
+import { getItemById } from "@/lib/data/items";
 import { ItemDetail } from "@/components/content/ItemDetail";
 
 interface ItemPageProps {
@@ -8,7 +8,7 @@ interface ItemPageProps {
 
 export default async function ItemPage({ params }: ItemPageProps) {
   const { id } = await params;
-  const item = getItemById(id);
+  const item = await getItemById(id);
   if (!item) notFound();
   return <ItemDetail item={item} />;
 }

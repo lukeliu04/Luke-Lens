@@ -1,7 +1,7 @@
-import { getAiItems } from "@/lib/data/mock-items";
+import { getAiItems } from "@/lib/data/items";
 import { AiDailyClient } from "./AiDailyClient";
 
-export default function AiDailyPage() {
-  const items = getAiItems();
+export default async function AiDailyPage() {
+  const items = await getAiItems();
   return <AiDailyClient initialItems={items} />;
 }

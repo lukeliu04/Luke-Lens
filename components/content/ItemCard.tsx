@@ -31,8 +31,8 @@ export function ItemCard({ item, showCategory = true }: ItemCardProps) {
   const t = useTranslations("badges");
   const [mounted, setMounted] = useState(false);
   const isZh = locale === "zh";
-  const title = isZh ? item.title_zh : item.title_en;
-  const summary = isZh ? item.summary_zh : item.summary_en;
+  const title = isZh && item.title_zh?.trim() ? item.title_zh : item.title_en;
+  const summary = isZh && item.summary_zh?.trim() ? item.summary_zh : item.summary_en;
   const dateLocale = isZh ? zhCN : enUS;
   const publishDate = new Date(item.publish_date);
   useEffect(() => setMounted(true), []);
